@@ -1,0 +1,20 @@
+{
+    "extracted_data": {
+        "insured_name": "DATE OF BIRTH FEIN (if applicable) MARITAL STATUS /",
+        "policy_number": "CONTACT",
+        "date_of_loss": null,
+        "vehicle_make": "T B Y O P D E Y",
+        "vehicle_year": null,
+        "injury": true
+    },
+    "validation": {
+        "status": "INCOMPLETE",
+        "missing_fields": [
+            "date_of_loss"
+        ]
+    },
+    "routing": {
+        "route": "MANUAL_REVIEW",
+        "explanation": "The FNOL document is missing or contains unclear mandatory fields such as date of loss. Manual review is required."
+    }
+}
