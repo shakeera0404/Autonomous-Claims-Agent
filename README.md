@@ -1,4 +1,4 @@
-Autonomous claims agent
+# Autonomous Claims Agent
 
 ## Overview
 This project implements a lightweight agent that processes
